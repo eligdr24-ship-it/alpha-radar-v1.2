@@ -1,0 +1,32 @@
+{
+  "name": "alpha-radar-v1-2-full-api-ready",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "node --watch server/src/index.js",
+    "client:dev": "vite --host 0.0.0.0 --config client/vite.config.js",
+    "build": "npm install --prefix client && npm run build --prefix client",
+    "start": "node server/src/index.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "express": "latest",
+    "cors": "latest",
+    "helmet": "latest",
+    "morgan": "latest",
+    "dotenv": "latest",
+    "node-cron": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
